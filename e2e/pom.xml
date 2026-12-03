@@ -20,7 +20,7 @@
 		<assertj.version>3.27.7</assertj.version>
 		<e2e.excludedGroups>nachweis</e2e.excludedGroups>
 		<e2e.reportsDirectory>${project.build.directory}/surefire-reports</e2e.reportsDirectory>
-		<postgresql.version>42.7.14</postgresql.version>
+		<postgresql.version>42.7.15</postgresql.version>
 		<!-- -Dtarget=legacy|modern selects base URL, selector map and DB -->
 		<target>legacy</target>
 	</properties>
